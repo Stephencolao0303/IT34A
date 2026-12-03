@@ -88,9 +88,9 @@ if ($action == 'export') {
 
     <h1>Welcome Admin</h1>
 
-    <a href="<?php echo BASE_URL; ?>/auth/signout.php">Sign Out</a>
+    <a href="<?= BASE_URL ?>/app/auth/signout.php">Sign Out</a>
 
-    <?php if ($section === 'activity-logs') : ?>
+    <?php if ($section === 'activity-logs') : ?>    
 
         <h4>Activity Logs
         <a href="index.php?section=activity-logs&amp;action=export">Export CSV</a>
